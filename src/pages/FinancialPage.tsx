@@ -4,6 +4,7 @@ import { Banknote, TrendingUp, IndianRupee, PieChart, Link2 } from 'lucide-react
 import { Button } from '@/components/ui/button';
 import { PieChart as RechartsPie, Pie, Cell, ResponsiveContainer, Tooltip } from 'recharts';
 import { formatINR } from '@/lib/utils';
+import { TaxBenefitCalculator } from '@/components/TaxBenefitCalculator';
 
 const financialData = [
   { name: 'Bank Accounts', value: 450000, color: 'hsl(214, 80%, 32%)' },
@@ -85,6 +86,9 @@ export default function FinancialPage() {
           </div>
         </motion.div>
       </div>
+
+      {/* Tax Benefit & Regime Advisor */}
+      <TaxBenefitCalculator />
     </div>
   );
 }

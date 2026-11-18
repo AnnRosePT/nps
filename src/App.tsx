@@ -12,6 +12,7 @@ import SchemesPage from "@/pages/SchemesPage";
 import AssistantPage from "@/pages/AssistantPage";
 import FinancialPage from "@/pages/FinancialPage";
 import DigiLockerPage from "@/pages/DigiLockerPage";
+import GrievancePage from "@/pages/GrievancePage";
 import LoginPage from "@/pages/LoginPage";
 import NotFound from "@/pages/NotFound";
 import "@/i18n";
@@ -34,6 +35,7 @@ const App = () => (
               <Route path="/financial" element={<FinancialPage />} />
               <Route path="/assistant" element={<AssistantPage />} />
               <Route path="/digilocker" element={<DigiLockerPage />} />
+              <Route path="/grievance" element={<GrievancePage />} />
               <Route path="/login" element={<LoginPage />} />
             </Route>
             <Route path="*" element={<NotFound />} />

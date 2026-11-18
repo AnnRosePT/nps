@@ -21,6 +21,7 @@ import {
   FileText,
   Shield,
   Building2,
+  ShieldAlert,
 } from 'lucide-react';
 
 export function AppSidebar() {
@@ -37,6 +38,7 @@ export function AppSidebar() {
     { title: t('nav.financial'), url: '/financial', icon: PieChart },
     { title: t('nav.assistant'), url: '/assistant', icon: MessageSquare },
     { title: t('nav.digilocker'), url: '/digilocker', icon: FileText },
+    { title: t('nav.grievance', 'Grievance Portal'), url: '/grievance', icon: ShieldAlert },
   ];
 
   return (

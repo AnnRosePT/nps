@@ -1,7 +1,7 @@
 # 🇮🇳 NPS Saathi — Your Trusted Pension Companion
 
 [![CI](https://github.com/AnnRosePT/nps/actions/workflows/ci.yml/badge.svg)](https://github.com/AnnRosePT/nps/actions)
-[![Build & Test](https://img.shields.io/badge/tests-32%20passed-brightgreen.svg)](https://github.com/AnnRosePT/nps)
+[![Build & Test](https://img.shields.io/badge/tests-45%20passed-brightgreen.svg)](https://github.com/AnnRosePT/nps)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-blue.svg)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-18.3-61dafb.svg)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-3.4-38bdf8.svg)](https://tailwindcss.com/)
@@ -18,6 +18,8 @@
 - 🤖 **AI-Powered Pension Assistant**: Get instant, contextual guidance on rules, returns, tax exemptions, and scheme choices with Web Speech Text-to-Speech (TTS) narration.
 - 🎙️ **Voice Query & Multilingual Support**: Fully localized in English, Hindi (हिंदी), Tamil (தமிழ்), and Malayalam (മലയാളം).
 - 🔒 **DigiLocker Integration**: Paperless e-KYC authentication, 6-digit OTP verification, and digitally signed certificate issuance.
+- ⚖️ **Tax Regime & Savings Advisor**: Compare Old vs. New Tax Regimes with Section 80CCD(1), 80CCD(1B) extra ₹50k, and 80CCD(2) employer contribution exemptions.
+- 🛡️ **PFRDA Grievance Redressal (CGMS)**: Centralized complaint lodging, SLA turnaround tracking across Protean & KFintech, and Ombudsman escalation assistance.
 - 👓 **Senior Citizen & Accessibility Mode**: Keyboard shortcut (`Alt + S`), high-contrast themes, scalable typography, and simplified navigation for seniors.
 - 📈 **Personalized Financial Dashboard**: Track investments, pension health scores, and asset allocation across equity, corporate bonds, and government securities.
 

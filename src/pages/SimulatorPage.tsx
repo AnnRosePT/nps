@@ -6,11 +6,13 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Slider } from '@/components/ui/slider';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Legend } from 'recharts';
-import { Calculator, IndianRupee, TrendingUp, ShieldCheck, PieChart, Sparkles, Download } from 'lucide-react';
+import { Calculator, IndianRupee, TrendingUp, ShieldCheck, PieChart, Sparkles, Download, Layers } from 'lucide-react';
 import { calculatePension, RISK_PROFILES, type PensionResult } from '@/lib/pensionCalculator';
 import { formatINR } from '@/lib/utils';
 import { generatePensionCSV, triggerFileDownload } from '@/lib/exportReport';
+import { Tier2CalculatorWidget } from '@/components/Tier2CalculatorWidget';
 import { toast } from 'sonner';
 
 export default function SimulatorPage() {
@@ -56,7 +58,14 @@ export default function SimulatorPage() {
         <p className="mt-1 text-muted-foreground senior-text-boost">{t('simulator.subtitle')}</p>
       </div>
 
-      <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
+      <Tabs defaultValue="tier1" className="space-y-6">
+        <TabsList className="grid w-full grid-cols-2 max-w-md h-auto p-1">
+          <TabsTrigger value="tier1" className="py-2 text-sm">Tier-I Retirement Pension</TabsTrigger>
+          <TabsTrigger value="tier2" className="py-2 text-sm">Tier-II Voluntary Savings</TabsTrigger>
+        </TabsList>
+
+        <TabsContent value="tier1">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
         {/* Form */}
         <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} className="gov-card space-y-6">
           <div className="space-y-2">
@@ -168,6 +177,12 @@ export default function SimulatorPage() {
           </div>
         </motion.div>
       </div>
+        </TabsContent>
+
+        <TabsContent value="tier2">
+          <Tier2CalculatorWidget />
+        </TabsContent>
+      </Tabs>
     </div>
   );
 }

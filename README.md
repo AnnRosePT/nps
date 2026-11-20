@@ -1,7 +1,7 @@
 # 🇮🇳 NPS Saathi — Your Trusted Pension Companion
 
 [![CI](https://github.com/AnnRosePT/nps/actions/workflows/ci.yml/badge.svg)](https://github.com/AnnRosePT/nps/actions)
-[![Build & Test](https://img.shields.io/badge/tests-45%20passed-brightgreen.svg)](https://github.com/AnnRosePT/nps)
+[![Build & Test](https://img.shields.io/badge/tests-49%20passed-brightgreen.svg)](https://github.com/AnnRosePT/nps)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-blue.svg)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-18.3-61dafb.svg)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-3.4-38bdf8.svg)](https://tailwindcss.com/)
@@ -14,6 +14,7 @@
 ## 🌟 Key Features
 
 - 📊 **Interactive Pension Simulator**: Accurately estimate retirement corpus, monthly annuity payouts, and tax savings under Tier I & Tier II NPS accounts. Includes year-by-year CSV export.
+- 💰 **Tier-II Voluntary Savings & Liquidity Planner**: Calculate market-linked wealth generation with zero lock-in and compare returns against traditional Bank Fixed Deposits (FD).
 - 🏛️ **NPS Schemes & Fund Managers Explorer**: Real-time performance metrics for top Pension Fund Managers (SBI, LIC, HDFC, ICICI, UTI, Kotak) with dynamic Auto Choice Lifecycle rebalancing (LC75, LC50, LC25).
 - 🤖 **AI-Powered Pension Assistant**: Get instant, contextual guidance on rules, returns, tax exemptions, and scheme choices with Web Speech Text-to-Speech (TTS) narration.
 - 🎙️ **Voice Query & Multilingual Support**: Fully localized in English, Hindi (हिंदी), Tamil (தமிழ்), and Malayalam (മലയാളം).

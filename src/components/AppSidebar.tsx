@@ -22,6 +22,7 @@ import {
   Shield,
   Building2,
   ShieldAlert,
+  Coins,
 } from 'lucide-react';
 
 export function AppSidebar() {
@@ -35,6 +36,7 @@ export function AppSidebar() {
     { title: t('nav.dashboard'), url: '/dashboard', icon: LayoutDashboard },
     { title: t('nav.simulator'), url: '/simulator', icon: Calculator },
     { title: t('nav.schemes', 'NPS Schemes'), url: '/schemes', icon: Building2 },
+    { title: t('nav.annuity', 'Annuity Quotes'), url: '/annuity', icon: Coins },
     { title: t('nav.financial'), url: '/financial', icon: PieChart },
     { title: t('nav.assistant'), url: '/assistant', icon: MessageSquare },
     { title: t('nav.digilocker'), url: '/digilocker', icon: FileText },

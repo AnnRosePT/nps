@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { IndianRupee, Calendar, TrendingUp, PiggyBank, ShieldCheck, Lightbulb } from 'lucide-react';
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
 import { formatINR, formatCompactINR } from '@/lib/utils';
+import { PensionHealthWidget } from '@/components/PensionHealthWidget';
 
 const projectionData = [
   { age: 30, corpus: 200000 },
@@ -28,6 +29,9 @@ export default function DashboardPage() {
   return (
     <div className="p-4 md:p-8 space-y-8">
       <h1 className="font-display text-3xl font-bold text-foreground">{t('dashboard.title')}</h1>
+
+      {/* Pension Health & Readiness Score */}
+      <PensionHealthWidget currentAge={32} monthlySalary={65000} monthlyNpsContribution={6000} currentCorpus={450000} />
 
       {/* Cards */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">

@@ -9,6 +9,7 @@ import LandingPage from "@/pages/LandingPage";
 import DashboardPage from "@/pages/DashboardPage";
 import SimulatorPage from "@/pages/SimulatorPage";
 import SchemesPage from "@/pages/SchemesPage";
+import AnnuityPage from "@/pages/AnnuityPage";
 import AssistantPage from "@/pages/AssistantPage";
 import FinancialPage from "@/pages/FinancialPage";
 import DigiLockerPage from "@/pages/DigiLockerPage";
@@ -32,6 +33,7 @@ const App = () => (
               <Route path="/dashboard" element={<DashboardPage />} />
               <Route path="/simulator" element={<SimulatorPage />} />
               <Route path="/schemes" element={<SchemesPage />} />
+              <Route path="/annuity" element={<AnnuityPage />} />
               <Route path="/financial" element={<FinancialPage />} />
               <Route path="/assistant" element={<AssistantPage />} />
               <Route path="/digilocker" element={<DigiLockerPage />} />

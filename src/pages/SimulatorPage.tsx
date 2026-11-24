@@ -13,6 +13,7 @@ import { calculatePension, RISK_PROFILES, type PensionResult } from '@/lib/pensi
 import { formatINR } from '@/lib/utils';
 import { generatePensionCSV, triggerFileDownload } from '@/lib/exportReport';
 import { Tier2CalculatorWidget } from '@/components/Tier2CalculatorWidget';
+import { StepUpCalculatorWidget } from '@/components/StepUpCalculatorWidget';
 import { toast } from 'sonner';
 
 export default function SimulatorPage() {
@@ -177,7 +178,9 @@ export default function SimulatorPage() {
           </div>
         </motion.div>
       </div>
-        </TabsContent>
+
+      <StepUpCalculatorWidget />
+    </TabsContent>
 
         <TabsContent value="tier2">
           <Tier2CalculatorWidget />

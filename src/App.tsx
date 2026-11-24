@@ -14,6 +14,8 @@ import AssistantPage from "@/pages/AssistantPage";
 import FinancialPage from "@/pages/FinancialPage";
 import DigiLockerPage from "@/pages/DigiLockerPage";
 import GrievancePage from "@/pages/GrievancePage";
+import GlossaryPage from "@/pages/GlossaryPage";
+import FaqPage from "@/pages/FaqPage";
 import LoginPage from "@/pages/LoginPage";
 import NotFound from "@/pages/NotFound";
 import "@/i18n";
@@ -38,6 +40,8 @@ const App = () => (
               <Route path="/assistant" element={<AssistantPage />} />
               <Route path="/digilocker" element={<DigiLockerPage />} />
               <Route path="/grievance" element={<GrievancePage />} />
+              <Route path="/glossary" element={<GlossaryPage />} />
+              <Route path="/faq" element={<FaqPage />} />
               <Route path="/login" element={<LoginPage />} />
             </Route>
             <Route path="*" element={<NotFound />} />

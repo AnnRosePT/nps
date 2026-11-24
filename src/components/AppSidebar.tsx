@@ -23,6 +23,8 @@ import {
   Building2,
   ShieldAlert,
   Coins,
+  BookOpen,
+  HelpCircle,
 } from 'lucide-react';
 
 export function AppSidebar() {
@@ -41,6 +43,8 @@ export function AppSidebar() {
     { title: t('nav.assistant'), url: '/assistant', icon: MessageSquare },
     { title: t('nav.digilocker'), url: '/digilocker', icon: FileText },
     { title: t('nav.grievance', 'Grievance Portal'), url: '/grievance', icon: ShieldAlert },
+    { title: t('nav.glossary', 'Glossary'), url: '/glossary', icon: BookOpen },
+    { title: t('nav.faq', 'FAQs'), url: '/faq', icon: HelpCircle },
   ];
 
   return (

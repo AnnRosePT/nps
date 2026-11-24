@@ -1,7 +1,7 @@
 # 🇮🇳 NPS Saathi — Your Trusted Pension Companion
 
 [![CI](https://github.com/AnnRosePT/nps/actions/workflows/ci.yml/badge.svg)](https://github.com/AnnRosePT/nps/actions)
-[![Build & Test](https://img.shields.io/badge/tests-56%20passed-brightgreen.svg)](https://github.com/AnnRosePT/nps)
+[![Build & Test](https://img.shields.io/badge/tests-70%20passed-brightgreen.svg)](https://github.com/AnnRosePT/nps)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-blue.svg)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-18.3-61dafb.svg)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-3.4-38bdf8.svg)](https://tailwindcss.com/)

@@ -4,6 +4,7 @@ import { IndianRupee, Calendar, TrendingUp, PiggyBank, ShieldCheck, Lightbulb } 
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
 import { formatINR, formatCompactINR } from '@/lib/utils';
 import { PensionHealthWidget } from '@/components/PensionHealthWidget';
+import { WithdrawalCalculatorWidget } from '@/components/WithdrawalCalculatorWidget';
 
 const projectionData = [
   { age: 30, corpus: 200000 },
@@ -107,6 +108,9 @@ export default function DashboardPage() {
           ))}
         </div>
       </motion.div>
+
+      {/* Emergency Partial Withdrawal Check */}
+      <WithdrawalCalculatorWidget />
     </div>
   );
 }

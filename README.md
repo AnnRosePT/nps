@@ -1,7 +1,7 @@
 # 🇮🇳 NPS Saathi — Your Trusted Pension Companion
 
 [![CI](https://github.com/AnnRosePT/nps/actions/workflows/ci.yml/badge.svg)](https://github.com/AnnRosePT/nps/actions)
-[![Build & Test](https://img.shields.io/badge/tests-78%20passed-brightgreen.svg)](https://github.com/AnnRosePT/nps)
+[![Build & Test](https://img.shields.io/badge/tests-89%20passed-brightgreen.svg)](https://github.com/AnnRosePT/nps)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-blue.svg)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-18.3-61dafb.svg)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-3.4-38bdf8.svg)](https://tailwindcss.com/)
@@ -13,6 +13,9 @@
 
 ## 🌟 Key Features
 
+- 💳 **Digital e-PRAN Card Generator**: Interactive card preview, Luhn PRAN formatting, QR code payload generation, Tier I & II status, and PDF/Print ready export.
+- 📈 **Historical NAV Tracker & PFM Comparison**: Real-time NAV records, multi-window CAGR benchmarks (1Y, 3Y, 5Y, Inception), and expense ratio cap (< 0.09%) compliance.
+- 🔄 **Scheme Switch & Rebalancing Simulator**: 100% tax-free asset reallocation under Section 10(44), age-based equity glide path checks, and 5-year wealth projection delta.
 - 📊 **Interactive Pension Simulator**: Accurately estimate retirement corpus, monthly annuity payouts, and tax savings under Tier I & Tier II NPS accounts. Includes year-by-year CSV export.
 - 💰 **Tier-II Voluntary Savings & Liquidity Planner**: Calculate market-linked wealth generation with zero lock-in and compare returns against traditional Bank Fixed Deposits (FD).
 - 📜 **Annuity Service Providers (ASP) & Quotations**: Compare lifelong monthly pensions from PFRDA-empanelled insurers (LIC, SBI Life, HDFC Life, ICICI Pru) with Return of Purchase Price (ROP) options.
@@ -49,29 +52,30 @@
 
 ### Installation
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/AnnRosePT/nps.git
-   cd nps
-   ```
+```bash
+# Clone the repository
+git clone https://github.com/AnnRosePT/nps.git
+cd nps
 
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
+# Install dependencies
+npm install
 
-3. **Start the development server:**
-   ```bash
-   npm run dev
-   ```
+# Start development server
+npm run dev
+```
 
-4. **Build for production:**
-   ```bash
-   npm run build
-   ```
+### Running Tests
+
+```bash
+# Run all unit tests with Vitest
+npm test
+
+# Run build bundle check
+npm run build
+```
 
 ---
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is licensed under the [MIT License](LICENSE).

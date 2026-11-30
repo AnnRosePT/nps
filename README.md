@@ -1,7 +1,7 @@
 # 🇮🇳 NPS Saathi — Your Trusted Pension Companion
 
 [![CI](https://github.com/AnnRosePT/nps/actions/workflows/ci.yml/badge.svg)](https://github.com/AnnRosePT/nps/actions)
-[![Build & Test](https://img.shields.io/badge/tests-89%20passed-brightgreen.svg)](https://github.com/AnnRosePT/nps)
+[![Build & Test](https://img.shields.io/badge/tests-107%20passed-brightgreen.svg)](https://github.com/AnnRosePT/nps)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-blue.svg)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-18.3-61dafb.svg)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-3.4-38bdf8.svg)](https://tailwindcss.com/)
@@ -13,6 +13,11 @@
 
 ## 🌟 Key Features
 
+- 📑 **PFRDA Master Circulars Directory**: Searchable repository of statutory circulars covering exit norms, investment caps, and grievance SLAs.
+- ⏰ **Annual Contribution & PRAN Active Status Tracker**: Track fiscal year deposits against the ₹1,000 threshold to prevent CRA account freeze.
+- 🏢 **Corporate NPS 80CCD(2) Tax Optimizer**: Maximize employer contributions (10% private, 14% govt) exempt under both Old and New Tax Regimes.
+- 👥 **NPS Nominee & Succession Allocation Manager**: Manage up to 3 nominees with 100% share verification and minor guardian compliance.
+- ⚖️ **Tier-I vs Tier-II Account Comparison & Advisor**: Interactive side-by-side matrices and personalized goal-based account recommendations.
 - 💳 **Digital e-PRAN Card Generator**: Interactive card preview, Luhn PRAN formatting, QR code payload generation, Tier I & II status, and PDF/Print ready export.
 - 📈 **Historical NAV Tracker & PFM Comparison**: Real-time NAV records, multi-window CAGR benchmarks (1Y, 3Y, 5Y, Inception), and expense ratio cap (< 0.09%) compliance.
 - 🔄 **Scheme Switch & Rebalancing Simulator**: 100% tax-free asset reallocation under Section 10(44), age-based equity glide path checks, and 5-year wealth projection delta.

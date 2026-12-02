@@ -1,7 +1,7 @@
 # 🇮🇳 NPS Saathi — Your Trusted Pension Companion
 
 [![CI](https://github.com/AnnRosePT/nps/actions/workflows/ci.yml/badge.svg)](https://github.com/AnnRosePT/nps/actions)
-[![Build & Test](https://img.shields.io/badge/tests-107%20passed-brightgreen.svg)](https://github.com/AnnRosePT/nps)
+[![Build & Test](https://img.shields.io/badge/tests-121%20passed-brightgreen.svg)](https://github.com/AnnRosePT/nps)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-blue.svg)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-18.3-61dafb.svg)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-3.4-38bdf8.svg)](https://tailwindcss.com/)
@@ -13,6 +13,10 @@
 
 ## 🌟 Key Features
 
+- 🚪 **NPS Exit & Annuity Split Planner**: Compare Superannuation (60/40) vs. Premature Exit (20/80) rules and ₹5L/₹2.5L 100% lump-sum thresholds.
+- 🗓️ **Systematic Lump Sum Withdrawal (SLW) Planner**: Simulate phased monthly, quarterly, or annual withdrawals of the 60% corpus up to age 75.
+- 🧾 **CRA & POP Fee Transparency Calculator**: Compare AMC, transaction fees, and eNPS vs. POP charges across Protean, KFintech, and CAMS.
+- ✅ **NPS KYC & Compliance Checklist**: Track PAN-Aadhaar seeding, CKYC, bank penny-drop, FATCA, and nominee compliance progress.
 - 📑 **PFRDA Master Circulars Directory**: Searchable repository of statutory circulars covering exit norms, investment caps, and grievance SLAs.
 - ⏰ **Annual Contribution & PRAN Active Status Tracker**: Track fiscal year deposits against the ₹1,000 threshold to prevent CRA account freeze.
 - 🏢 **Corporate NPS 80CCD(2) Tax Optimizer**: Maximize employer contributions (10% private, 14% govt) exempt under both Old and New Tax Regimes.

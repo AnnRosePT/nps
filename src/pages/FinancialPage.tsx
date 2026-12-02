@@ -5,6 +5,11 @@ import { Button } from '@/components/ui/button';
 import { PieChart as RechartsPie, Pie, Cell, ResponsiveContainer, Tooltip } from 'recharts';
 import { formatINR } from '@/lib/utils';
 import { TaxBenefitCalculator } from '@/components/TaxBenefitCalculator';
+import { CorporateNpsWidget } from '@/components/CorporateNpsWidget';
+import { CraChargesComparisonWidget } from '@/components/CraChargesComparisonWidget';
+import { ExitRulesCalculatorWidget } from '@/components/ExitRulesCalculatorWidget';
+import { SlwPlannerWidget } from '@/components/SlwPlannerWidget';
+import { KycComplianceChecklistWidget } from '@/components/KycComplianceChecklistWidget';
 
 const financialData = [
   { name: 'Bank Accounts', value: 450000, color: 'hsl(214, 80%, 32%)' },
@@ -89,6 +94,13 @@ export default function FinancialPage() {
 
       {/* Tax Benefit & Regime Advisor */}
       <TaxBenefitCalculator />
+
+      {/* Corporate NPS, Charges, Exit Rules, SLW & KYC Tools */}
+      <CorporateNpsWidget />
+      <CraChargesComparisonWidget />
+      <ExitRulesCalculatorWidget />
+      <SlwPlannerWidget />
+      <KycComplianceChecklistWidget />
     </div>
   );
 }

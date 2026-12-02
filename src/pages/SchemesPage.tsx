@@ -6,6 +6,8 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Slider } from '@/components/ui/slider';
 import { Badge } from '@/components/ui/badge';
 import { Building2, PieChart, ShieldAlert, CheckCircle2, TrendingUp, Percent, ArrowUpDown } from 'lucide-react';
+import { NavComparisonWidget } from '@/components/NavComparisonWidget';
+import { SchemeSwitchWidget } from '@/components/SchemeSwitchWidget';
 
 interface FundManager {
   name: string;
@@ -294,6 +296,11 @@ export default function SchemesPage() {
           </div>
         </TabsContent>
       </Tabs>
+
+      <div className="space-y-8">
+        <NavComparisonWidget />
+        <SchemeSwitchWidget />
+      </div>
     </div>
   );
 }

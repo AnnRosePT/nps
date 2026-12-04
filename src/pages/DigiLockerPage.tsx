@@ -6,6 +6,8 @@ import { Input } from '@/components/ui/input';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription, DialogFooter } from '@/components/ui/dialog';
 import { FileText, FileCheck, Award, Download, ExternalLink, ShieldCheck, CheckCircle2, Lock, KeyRound } from 'lucide-react';
 import { INITIAL_DOCUMENTS, verifyOtp, generateCertificateContent, type DigiLockerDoc } from '@/lib/digilockerService';
+import { PranCardWidget } from '@/components/PranCardWidget';
+import { NomineeManagerWidget } from '@/components/NomineeManagerWidget';
 import { toast } from 'sonner';
 
 export default function DigiLockerPage() {
@@ -151,6 +153,12 @@ export default function DigiLockerPage() {
             </motion.div>
           );
         })}
+      </div>
+
+      {/* Digital e-PRAN Card & Nominee Registry */}
+      <div className="space-y-8">
+        <PranCardWidget />
+        <NomineeManagerWidget />
       </div>
 
       {/* OTP Verification Modal */}

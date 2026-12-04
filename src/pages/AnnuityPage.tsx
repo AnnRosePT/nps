@@ -1,6 +1,9 @@
 import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
 import { AnnuityQuoteWidget } from '@/components/AnnuityQuoteWidget';
+import { DefermentPlannerWidget } from '@/components/DefermentPlannerWidget';
+import { PopLocatorWidget } from '@/components/PopLocatorWidget';
+import { PfrdaCircularsWidget } from '@/components/PfrdaCircularsWidget';
 import { ShieldCheck, Info, FileCheck, CheckCircle2, Landmark } from 'lucide-react';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 
@@ -41,6 +44,11 @@ export default function AnnuityPage() {
 
       {/* Main Quotation Engine Widget */}
       <AnnuityQuoteWidget />
+
+      {/* Deferment, POP Locator & Regulatory Circulars */}
+      <DefermentPlannerWidget />
+      <PopLocatorWidget />
+      <PfrdaCircularsWidget />
     </div>
   );
 }

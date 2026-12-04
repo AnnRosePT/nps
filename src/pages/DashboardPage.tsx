@@ -5,6 +5,10 @@ import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContai
 import { formatINR, formatCompactINR } from '@/lib/utils';
 import { PensionHealthWidget } from '@/components/PensionHealthWidget';
 import { WithdrawalCalculatorWidget } from '@/components/WithdrawalCalculatorWidget';
+import { AccountStatusWidget } from '@/components/AccountStatusWidget';
+import { AccountTypeComparisonWidget } from '@/components/AccountTypeComparisonWidget';
+import { InflationImpactWidget } from '@/components/InflationImpactWidget';
+import { NpsVsPpfWidget } from '@/components/NpsVsPpfWidget';
 
 const projectionData = [
   { age: 30, corpus: 200000 },
@@ -111,6 +115,12 @@ export default function DashboardPage() {
 
       {/* Emergency Partial Withdrawal Check */}
       <WithdrawalCalculatorWidget />
+
+      {/* Account Status, Inflation, Wealth Comparator & Account Types */}
+      <AccountStatusWidget />
+      <InflationImpactWidget />
+      <NpsVsPpfWidget />
+      <AccountTypeComparisonWidget />
     </div>
   );
 }

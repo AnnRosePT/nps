@@ -1,7 +1,7 @@
 # 🇮🇳 NPS Saathi — Your Trusted Pension Companion
 
 [![CI](https://github.com/AnnRosePT/nps/actions/workflows/ci.yml/badge.svg)](https://github.com/AnnRosePT/nps/actions)
-[![Build & Test](https://img.shields.io/badge/tests-121%20passed-brightgreen.svg)](https://github.com/AnnRosePT/nps)
+[![Build & Test](https://img.shields.io/badge/tests-132%20passed-brightgreen.svg)](https://github.com/AnnRosePT/nps)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-blue.svg)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-18.3-61dafb.svg)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-3.4-38bdf8.svg)](https://tailwindcss.com/)
@@ -13,6 +13,10 @@
 
 ## 🌟 Key Features
 
+- 📉 **Inflation & Real Purchasing Power Estimator**: Calculate real pension purchasing power at retirement and mid-retirement with step-up multipliers.
+- ⏳ **NPS Deferment & Continuation Planner (Age 60–75)**: Model corpus growth when deferring lump-sum withdrawal, annuity purchase (up to 3 years), or continuing contributions until age 75.
+- 📍 **PFRDA POP & eNPS Locator Directory**: Search authorized banks, India Post, and online eNPS portals with supported services and toll-free helplines.
+- ⚖️ **NPS vs. PPF vs. EPF/VPF Wealth Comparator**: Side-by-side compounding projections and Section 80CCD(1B) tax savings comparisons.
 - 🚪 **NPS Exit & Annuity Split Planner**: Compare Superannuation (60/40) vs. Premature Exit (20/80) rules and ₹5L/₹2.5L 100% lump-sum thresholds.
 - 🗓️ **Systematic Lump Sum Withdrawal (SLW) Planner**: Simulate phased monthly, quarterly, or annual withdrawals of the 60% corpus up to age 75.
 - 🧾 **CRA & POP Fee Transparency Calculator**: Compare AMC, transaction fees, and eNPS vs. POP charges across Protean, KFintech, and CAMS.
